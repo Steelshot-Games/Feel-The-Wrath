@@ -1,21 +1,19 @@
 {
   "name": "feel-the-wrath",
   "productName": "Feel The Wrath",
-  "version": "1.12.1",
+  "version": "2.0.0",
   "description": "Feel The Wrath",
-  "author": "Feel The Wrath Development",
+  "author": "Steelshot Games",
   "main": "main.js",
   "scripts": {
     "start": "electron .",
     "dist": "electron-builder --win nsis --x64",
-    "release": "electron-builder --win nsis --x64 --publish always",
-    "deploy": "wrangler deploy",
-    "preview": "wrangler dev"
+    "release": "electron-builder --win nsis --x64 --publish always"
   },
   "build": {
     "appId": "com.lowpolydevs.feelthewrath",
     "productName": "Feel The Wrath",
-    "copyright": "Feel The Wrath Development",
+    "copyright": "\u00a9 2026 Steelshot Games",
     "files": [
       "main.js",
       "preload.js",
@@ -47,7 +45,7 @@
     "publish": [
       {
         "provider": "github",
-        "owner": "Aces22378-Dev",
+        "owner": "Steelshot-Games",
         "repo": "feel-the-wrath",
         "releaseType": "release"
       }
@@ -55,8 +53,7 @@
   },
   "devDependencies": {
     "electron": "^45.4.1",
-    "electron-builder": "^26.18.0",
-    "wrangler": "^4.169.0"
+    "electron-builder": "^26.18.0"
   },
   "dependencies": {
     "@xhayper/discord-rpc": "^1.5.1",

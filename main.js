@@ -19,7 +19,7 @@ process.on('uncaughtException', e => fail('crashed', e));
 // with an image named "logo" under Rich Presence -> Art Assets). ITCH_URL: the game's itch.io page.
 const DISCORD_CLIENT_ID = '1574371364960346233';
 const ITCH_URL = 'https://aces22378-dev.itch.io/feel-the-wrath';
-const RELEASES_URL = 'https://github.com/Aces22378-Dev/feel-the-wrath/releases/latest';
+const RELEASES_URL = 'https://github.com/Steelshot-Games/feel-the-wrath/releases/latest';
 const rpc = (() => {
   let client = null, ready = false, want = {details: 'In the menu', state: '', since: 0}, retry = null, stats = null;
   const big = n => n >= 999999999 ? '∞' : n >= 1e6 ? (n / 1e6).toFixed(1).replace(/\.0$/, '') + 'M' : n >= 1e4 ? Math.round(n / 1e3) + 'k' : n.toLocaleString('en-US');
